@@ -35,7 +35,7 @@ void game()
 	{
 		printf("\n你还有%d次机会\n", count);
 		printf("请猜数字：\n");
-		scanf("%d\n", &guess);
+		scanf("%d", &guess);
 		if (guess > r)
 		{
 			printf("猜大了\n");

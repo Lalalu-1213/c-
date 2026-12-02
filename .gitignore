@@ -1,0 +1,20 @@
+# Visual Studio IDE 缓存
+.vs/
+
+# 编译输出目录
+x64/
+Debug/
+Release/
+
+# 编译产物文件
+*.exe
+*.pdb
+*.obj
+*.ilk
+*.idb
+*.ipch
+*.tlog
+*.vsidx
+
+# 系统垃圾文件
+Thumbs.db
