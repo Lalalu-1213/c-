@@ -5,6 +5,8 @@
 x64/
 Debug/
 Release/
+obj/
+bin/
 
 # 编译产物文件
 *.exe
